@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*.p12
+*.jwt
+*.duckdb
+*.duckdb.wal
+*.sas7bdat
+*.parquet
+.DS_Store
+__pycache__/
